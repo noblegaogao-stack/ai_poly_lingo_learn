@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-0: #070a12;
+  --bg-1: #0b1020;
+  --panel: rgba(16, 20, 38, 0.65);
+  --panel-2: rgba(20, 27, 52, 0.65);
+  --stroke: rgba(221, 230, 255, 0.12);
+  --text: rgba(241, 244, 255, 0.95);
+  --muted: rgba(241, 244, 255, 0.68);
+  --accent: #20e3b2;
+  --accent-2: #ffbf3b;
+  --danger: #ff4d6d;
+
+  font-family: "Spline Sans", ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", "Noto Sans", sans-serif;
+  line-height: 1.45;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px 800px at 15% 10%, rgba(32, 227, 178, 0.14), transparent 60%),
+    radial-gradient(900px 600px at 85% 15%, rgba(255, 191, 59, 0.12), transparent 55%),
+    radial-gradient(900px 700px at 45% 95%, rgba(91, 111, 255, 0.16), transparent 55%),
+    linear-gradient(180deg, var(--bg-0), var(--bg-1));
+  color: var(--text);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 22px 22px;
+  opacity: 0.22;
+  mix-blend-mode: overlay;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0.03), transparent 35%, rgba(255, 255, 255, 0.02));
+  opacity: 0.9;
+}
